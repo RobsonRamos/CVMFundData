@@ -148,6 +148,12 @@ Tests run automatically on every push and pull request through [GitHub Actions](
 
 ---
 
+## 📄 License
+
+Distributed under the [MIT License](LICENSE). © 2021 Robson Ramos
+
+---
+
 <div align="center">
 
 Made with ☕ by [Robson Ramos](https://github.com/RobsonRamos) · If this project helped you, consider giving it a ⭐
